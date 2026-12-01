@@ -70,8 +70,8 @@ Diseñar, validar y pilotar una alternativa técnicamente viable para la segrega
 | Visita técnica al Lab881 y entrevistas a operadores | Martina Pérez | 05-09-2026 | Completado |
 | Levantamiento cuantitativo y caracterización de residuos (resina/láser) | Juan Pérez | 12-09-2026 | Completado |
 | Definición del flujo prioritario y benchmarking de soluciones | Todo el equipo | 19-09-2026 | Completado |
-| Diseño conceptual y desarrollo del prototipo / procedimiento | María Ignacia Pino, Bastián Cárcamo | 03-10-2026 | En progreso |
-| Pruebas piloto y validación en terreno con contraparte | Todo el equipo | 17-10-2026 | Pendiente |
+| Diseño conceptual y desarrollo del prototipo / procedimiento | María Ignacia Pino, Bastián Cárcamo | 03-10-2026 | Completado |
+| Pruebas piloto y validación en terreno con contraparte | Todo el equipo | 17-10-2026 | Completado |
 
 ## Prototipo de registro y dashboard
 
